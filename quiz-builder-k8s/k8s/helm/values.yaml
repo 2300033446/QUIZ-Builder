@@ -1,0 +1,9 @@
+frontend:
+  image: your-dockerhub-username/quiz-frontend:v1
+  replicas: 2
+  servicePort: 80
+
+backend:
+  image: your-dockerhub-username/quiz-backend:v1
+  replicas: 2
+  servicePort: 8080
